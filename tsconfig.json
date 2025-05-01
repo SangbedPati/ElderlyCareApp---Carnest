@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "jsx": "react-native",
+    "moduleResolution": "node",
+    "paths": {
+      "@/*": [
+        "./*"
+      ],
+      "@/shared-components/*": [
+        "./app/shared-components/*"
+      ],
+      "@/caregiver/*": [
+        "./app/caregiver/*"
+      ],
+      "@/elderly/*": [
+        "./app/elderly/*"
+      ]
+    }
+  },
+  "extends": "expo/tsconfig.base",
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+  ]
+}
